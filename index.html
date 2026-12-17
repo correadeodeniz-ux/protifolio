@@ -1,0 +1,526 @@
+<!-- Informa ao navegador que o documento utiliza HTML5 -->
+<!DOCTYPE html>
+
+<!-- Elemento principal do HTML e idioma português do Brasil -->
+<html lang="pt-BR">
+
+<head>
+  <!-- Define a codificação de caracteres para aceitar acentos e símbolos -->
+  <meta charset="UTF-8">
+
+  <!-- Permite que o site se adapte a diferentes tamanhos de tela -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Define o nome que aparece na aba do navegador -->
+  <title>Deodeniz | Portfólio</title>
+
+  <!-- Descrição do site utilizada pelos mecanismos de busca -->
+  <meta name="description" content="Portfólio pessoal de Deodeniz - Designer e estudante de Técnico em Informática.">
+
+  <!-- Prepara a conexão com o Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+
+  <!-- Prepara a conexão com o servidor das fontes -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Importa as fontes Macondo e Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Macondo&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Conecta o arquivo CSS responsável pela aparência do site -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ================= CABEÇALHO ================= -->
+
+  <!-- Cabeçalho principal do site --> 
+  <header class="header">
+
+    <!-- Logo do portfólio que direciona para a página inicial -->
+    <a href="#home" class="logo">Deodeniz<span>.</span></a>
+
+    <!-- Caixa de seleção utilizada para controlar o menu responsivo -->
+    <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+    <!-- Botão visual que abre e fecha o menu -->
+    <label for="menu-toggle" class="menu-icon" aria-label="Abrir menu">
+      <span></span><span></span><span></span>
+    </label>
+
+    <!-- Menu de navegação com links para as seções do site -->
+    <nav class="nav">
+
+      <!-- Link para a página inicial -->
+      <a href="#home" class="active">Home</a>
+
+      <!-- Link para a seção sobre -->
+      <a href="#sobre">Sobre</a>
+
+      <!-- Link para a seção de serviços -->
+      <a href="#Blocogremista">Bloco gremista</a>
+
+      <!-- Link para a seção de projetos -->
+      <a href="#projetos">Projetos</a>
+
+      <!-- Link para a seção de contato -->
+      <a href="#contato">Contato</a>
+
+      <!-- Botão que permite baixar o currículo em PDF -->
+      <a href="curriculo.pdf" download class="btn btn-nav">Download CV</a>
+
+    </nav>
+  </header>
+
+  <!-- MAIN: contém o conteúdo principal da página -->
+  <main>
+
+    <!-- ================= HOME ================= -->
+
+    <!-- Primeira seção do site, responsável pela apresentação inicial -->
+    <section id="home" class="hero">
+
+      <!-- Coluna esquerda com nome, apresentação e redes sociais -->
+      <div class="hero-left">
+
+        <!-- Título principal de apresentação -->
+        <h1 class="hero-title">Fala tchê! Eu sou o</h1>
+
+        <!-- Nome do proprietário do portfólio -->
+        <h2 class="hero-name">Deodeniz.</h2>
+
+        <!-- SVG: cria elementos gráficos vetoriais decorativos -->
+        <svg class="squiggle" viewBox="0 0 300 140" fill="none" aria-hidden="true">
+
+          <!-- Desenha uma pequena seta -->
+          <path d="M20 40 V10 M12 20 L20 10 L28 20" stroke="#2f7d6d" stroke-width="1.5" stroke-linecap="round"/>
+
+          <!-- Desenha uma linha curva decorativa -->
+          <path d="M20 40 C20 120 90 130 150 90 C210 50 260 30 300 70" stroke="#2f7d6d" stroke-width="1.5" stroke-dasharray="6 6" stroke-linecap="round"/>
+
+        </svg>
+
+        <!-- Bloco que apresenta os anos de experiência -->
+        <div class="experience">
+
+          <!-- Número de anos em destaque -->
+          <strong>21</strong>
+
+          <!-- Descrição do número apresentado -->
+          <span>ANOS DE<br>IDADE</span>
+
+        </div>
+
+        <!-- Área que reúne os links das redes sociais -->
+        <div class="social">
+
+          <!-- Link externo para o Facebook -->
+          <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+
+            <!-- SVG responsável pelo desenho do ícone do Facebook -->
+            <svg viewBox="0 0 24 24"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"/></svg>
+
+          </a>
+
+          <!-- Link externo para o Instagram -->
+          <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+
+            <!-- SVG responsável pelo desenho do ícone do Instagram -->
+            <svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 5.5A4.5 4.5 0 1 0 12 16.5 4.5 4.5 0 0 0 12 7.5zm0 2a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM17.3 5.6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/></svg>
+
+          </a>
+
+          <!-- Link externo para o Twitter -->
+          <a href="https://twitter.com/" target="_blank" rel="noopener" aria-label="Twitter">
+
+            <!-- SVG responsável pelo desenho do ícone do Twitter -->
+            <svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.5-2.4.7.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1a4.1 4.1 0 0 0-7 3.7C8.4 8.8 5.4 7.2 3.4 4.7c-1.1 1.9-.5 4.2 1.2 5.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.6.2-1.2.2-1.8.1.5 1.6 2 2.8 3.8 2.9A8.3 8.3 0 0 1 2 18.4 11.7 11.7 0 0 0 8.3 20.2c7.5 0 11.7-6.3 11.4-12 .8-.6 1.5-1.3 2.3-2.3z"/></svg>
+
+          </a>
+
+          <!-- Link externo para o LinkedIn -->
+          <a href="https://linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+
+            <!-- SVG responsável pelo desenho do ícone do LinkedIn -->
+            <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3V9.5zm7 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4V9.5z"/></svg>
+
+          </a>
+        </div>
+      </div>
+
+      <!-- Coluna central que apresenta a fotografia -->
+      <div class="hero-center">
+
+        <!-- Contêiner responsável pelo formato circular da fotografia -->
+        <div class="photo-circle">
+
+          <!-- Área que recorta a imagem para caber no espaço definido -->
+          <div class="photo-clip">
+
+            <!-- Imagem de perfil e descrição alternativa para acessibilidade -->
+            <img src="imagens/foto.png" alt="Foto de Deodeniz com a camisa do Grêmio">
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Coluna direita com frase pessoal e avaliação -->
+      <div class="hero-right">
+
+        <!-- Parágrafo que apresenta a frase pessoal -->
+        <p class="quote">
+          Ser gremista não é apenas torcer, é carregar no peito uma paixão que nem o tempo apaga.
+
+          <!-- Parte da frase destacada em negrito -->
+          <strong>Até o fim, pelo Grêmio!</strong>
+        </p>
+
+        <!-- Cartão visual que apresenta avaliações -->
+        <div class="review-card">
+
+          <!-- Parte superior do cartão -->
+          <div class="review-top">
+
+            <!-- Quantidade de avaliações apresentada -->
+            <span>12k Reviews On</span>
+
+            <!-- Exibição de cinco estrelas -->
+            <span class="stars" aria-label="5 estrelas">★★★★★</span>
+
+          </div>
+
+          <!-- Parte inferior do cartão -->
+          <div class="review-bottom">
+
+            <!-- Grupo de avatares representados por letras -->
+            <div class="avatars">
+              <i>D</i><i>E</i><i>O</i><i>N</i>
+            </div>
+
+            <!-- Nota numérica apresentada no cartão -->
+            <b class="rating">4.9</b>
+
+          </div>
+        </div>
+
+        <!-- Identificação da profissão -->
+        <span class="role">Designer.</span>
+
+      </div>
+    </section>
+
+    <!-- ================= SOBRE ================= -->
+
+    <!-- Seção responsável pela apresentação pessoal -->
+    <section id="sobre" class="section">
+
+      <!-- Cabeçalho interno da seção -->
+      <div class="section-head">
+
+        <!-- Pequena etiqueta que identifica a seção -->
+        <span class="tag">Sobre mim</span>
+
+        <!-- Título principal da seção -->
+        <h2>Quem é o <em>Deodeniz</em>?</h2>
+
+      </div>
+
+      <!-- Grade que organiza o texto e a formação -->
+      <div class="about-grid">
+
+        <!-- Área que contém os textos de apresentação -->
+        <div class="about-text">
+
+          <!-- Primeiro parágrafo sobre o proprietário do portfólio -->
+          <p>
+            Sou estudante do Curso Técnico em Informática no Senac São Luiz Gonzaga, apaixonado por
+            design, tecnologia e por criar interfaces bonitas e fáceis de usar. Gaúcho de coração
+            e gremista de berço, levo para os projetos a mesma garra da torcida: ir até o fim.
+          </p>
+
+          <!-- Segundo parágrafo sobre objetivos e desenvolvimento profissional -->
+          <p>
+            Estou sempre aprendendo coisas novas e buscando evoluir como profissional,
+            unindo criatividade e lógica para transformar ideias em projetos reais.
+          </p>
+
+        </div>
+
+        <!-- Linha do tempo que apresenta a formação e os cursos -->
+        <div class="timeline">
+
+          <!-- Título da área de formação -->
+          <h3>Formação e cursos</h3>
+
+          <!-- Lista que agrupa os cursos e formações -->
+          <ul>
+
+            <!-- Primeiro item da lista -->
+            <li>
+
+              <!-- Período da formação -->
+              <span class="year">2026 - Atual</span>
+
+              <!-- Nome do curso -->
+              <strong>Técnico em Informática</strong>
+
+              <!-- Instituição de ensino -->
+              <small>Senac São Luiz Gonzaga</small>
+
+            </li>
+
+            <!-- Segundo item da lista -->
+            <li>
+              <span class="year">2024</span>
+              <strong>Ensino Médio</strong>
+              <small>Completo</small>
+            </li>
+
+            <!-- Terceiro item da lista -->
+            <li>
+              <span class="year">2026</span>
+              <strong>Curso / Certificação</strong>
+              <small>Cursando Senac RS</small>
+            </li>
+
+          </ul>
+        </div>
+      </div>
+
+      <!-- Área responsável pela apresentação das habilidades -->
+      <div class="skills">
+
+        <!-- Título das habilidades -->
+        <h3>Habilidades</h3>
+
+        <!-- Primeiro bloco de habilidade: HTML -->
+        <div class="skill">
+
+          <!-- Nome da habilidade e percentual -->
+          <div class="skill-info"><span>HTML</span><span>50%</span></div>
+
+          <!-- Barra visual que representa o nível de conhecimento -->
+          <div class="bar"><div style="width:50%"></div></div>
+
+        </div>
+
+        <!-- Segundo bloco de habilidade: CSS -->
+        <div class="skill">
+          <div class="skill-info"><span>CSS</span><span>65%</span></div>
+          <div class="bar"><div style="width:65%"></div></div>
+        </div>
+
+        <!-- Terceiro bloco de habilidade: Design -->
+        <div class="skill">
+          <div class="skill-info"><span>Design (Figma / Penpot)</span><span>45%</span></div>
+          <div class="bar"><div style="width:45%"></div></div>
+        </div>
+
+        <!-- Quarto bloco de habilidade: Lógica de programação -->
+        <div class="skill">
+          <div class="skill-info"><span>Lógica de programação</span><span>60%</span></div>
+          <div class="bar"><div style="width:60%"></div></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= SERVIÇOS ================= -->
+
+    <!-- Seção que apresenta os serviços oferecidos -->
+    <section id="Blocogremista" class="section">
+
+      <!-- Cabeçalho da seção -->
+      <div class="section-head">
+        <span class="tag">Bloco gremista</span>
+        <h2>Futebol <em>gremista</em></h2>
+      </div>
+
+      <!-- Contêiner que organiza os cartões de serviços -->
+      <div class="cards">
+
+        <!-- Primeiro cartão: Design de Interfaces -->
+        <article class="card">
+
+          <!-- Ícone visual do serviço -->
+          <div><img src="imagens/g3.jpeg"> </div>
+
+          <!-- Nome do serviço -->
+          <h3>Campeão Mundial 1983</h3>
+
+          <!-- Descrição do serviço -->
+          <p>Em Tóquio, o Grêmio venceu o Hamburgo (Alemanha) por 2 a 1 na prorrogação, com dois gols de Renato Gaúcho, conquistando o mundo pela primeira vez.</p>
+
+        </article>
+
+        <!-- Segundo cartão: Desenvolvimento Web -->
+        <article class="card">
+          <div><img src="imagens/g2.jpeg"> </div>
+          <h3>Campeão da Libertadores 2017</h3>
+          <p>Com duas vitórias sobre o Lanús (Argentina) — 1 a 0 na Arena e 2 a 1 na Argentina, com golaços de Fernandinho e Luan —, o Grêmio alcançou o tricampeonato da América.</p>
+        </article>
+
+        <!-- Terceiro cartão: Identidade Visual -->
+        <article class="card">
+          <div><img src="imagens/g1.jpeg"> </div>
+          <h3>Campeão Copa do Brasil 2016</h3>
+          <p>Após vencer o Atlético-MG por 3 a 1 fora de casa e empatar em 1 a 1 na Arena, o Tricolor encerrou um jejum de 15 anos sem títulos nacionais e sagrou-se pentacampeão.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= PROJETOS ================= -->
+
+    <!-- Seção que apresenta os projetos realizados -->
+    <section id="projetos" class="section">
+
+      <!-- Cabeçalho da seção -->
+      <div class="section-head">
+        <span class="tag">Projetos</span>
+        <h2>Meus <em>trabalhos</em></h2>
+      </div>
+
+      <!-- Contêiner que organiza os cartões de projetos -->
+      <div class="projects">
+
+        <!-- Primeiro cartão: Portfólio Pessoal -->
+        <article class="project">
+
+          <!-- Espaço reservado para a imagem do projeto -->
+          <div class="project-img">Imagem do projeto</div>
+
+          <!-- Informações sobre o projeto -->
+          <div class="project-info">
+
+            <!-- Nome do projeto -->
+            <h3>Portfólio Pessoal</h3>
+
+            <!-- Descrição do projeto -->
+            <p>Site de apresentação desenvolvido em HTML e CSS durante o curso técnico.</p>
+
+            <!-- Tecnologias utilizadas no projeto -->
+            <div class="chips"><span>HTML</span><span>CSS</span></div>
+
+            <!-- Link para visualizar o projeto -->
+            <a href="#" class="link">Ver projeto →</a>
+
+          </div>
+        </article>
+
+        <!-- Segundo cartão de projeto -->
+        <article class="project">
+          <div><img src="imagens/escala.jpeg"> </div>
+          <div class="project-info">
+            <h3>Escala de Serviço</h3>
+            <p>Sistema desktop com calendário mensal para controlar plantões (escala preta e vermelha), efetivo e férias, com resumo do período.</p>
+            <div class="chips"><span>Python</span><span>CustomTkinter</span><span>SQLite</span></div>
+            <a href="https://github.com/correadeodeniz-ux/projeto_escala_servi-o" class="link" download>Ver no GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Terceiro cartão de projeto -->
+        <article class="project">
+          <div><img src="imagens/diagnostico.jpeg"> </div>
+          <div class="project-info">
+            <h3>Diagnóstico Técnico</h3>
+            <p>Script em Python que roda ipconfig, ping e systeminfo e gera um relatório de diagnóstico do computador, abrindo no Bloco de Notas.</p>
+            <div class="chips"><span>Python</span><span>Redes</span><span>Windows</span></div>
+            <a href="https://github.com/correadeodeniz-ux/diagnostico_de_rede" class="link" download>Ver no GitHub →</a>
+          </div>
+        </article>
+
+        <!-- Quarto cartão de projeto -->
+        <article class="project">
+          <div><img src="imagens/calculadora.jpeg"> </div>
+          <div class="project-info">
+            <h3>Calculadora Científica</h3>
+            <p>Calculadora com interface gráfica que faz as operações básicas, potência, raiz quadrada e porcentagem, com tratamento de erros.</p>
+            <div class="chips"><span>Python</span><span>CustomTkinter</span></div>
+            <a href="https://github.com/correadeodeniz-ux/calculadora-cientifica" class="link" target="_blank" rel="noopener">Ver no GitHub →</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ================= CONTATO ================= -->
+
+    <!-- Seção responsável pelas informações de contato -->
+    <section id="contato" class="section">
+
+      <!-- Cabeçalho da seção -->
+      <div class="section-head">
+        <span class="tag">Contato</span>
+        <h2>Vamos <em>conversar</em>?</h2>
+      </div>
+
+      <!-- Grade que organiza as informações e o formulário -->
+      <div class="contact-grid">
+
+        <!-- Área com informações pessoais de contato -->
+        <div class="contact-info">
+
+          <!-- Texto de apresentação da área de contato -->
+          <p>Quer trabalhar comigo ou só trocar uma ideia? Manda uma mensagem!</p>
+
+          <!-- Lista com os dados de contato -->
+          <ul>
+
+            <!-- Endereço de e-mail; mailto permite abrir o aplicativo de e-mail -->
+            <li><b>E-mail:</b> <a href="mailto:correadeodeniz@gmail.com">correadeodeniz@gmail.com</a></li>
+
+            <!-- Número e link para contato pelo WhatsApp -->
+            <li><b>WhatsApp:</b> <a href="https://wa.me/55 9 97132331" target="_blank" rel="noopener">55 9 97132331</a></li>
+
+            <!-- Cidade e estado -->
+            <li><b>Cidade:</b> São Luiz Gonzaga - RS</li>
+
+          </ul>
+        </div>
+
+        <!-- Formulário utilizado para receber mensagens -->
+        <form class="form" action="mailto:seuemail@exemplo.com" method="post" enctype="text/plain">
+
+          <!-- Identificação do campo de nome -->
+          <label for="nome">Nome</label>
+
+          <!-- Campo para digitar o nome do visitante -->
+          <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+          <!-- Identificação do campo de e-mail -->
+          <label for="email">E-mail</label>
+
+          <!-- Campo para digitar o endereço de e-mail -->
+          <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+          <!-- Identificação do campo de mensagem -->
+          <label for="mensagem">Mensagem</label>
+
+          <!-- Área de texto para escrever a mensagem -->
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea>
+
+          <!-- Botão responsável por enviar o formulário -->
+          <button type="submit" class="btn">Enviar mensagem</button>
+
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= RODAPÉ ================= -->
+
+  <!-- Rodapé que aparece no final da página -->
+  <footer class="footer">
+
+    <!-- Texto de direitos autorais -->
+    <p>© 2026 Deodeniz. Todos os direitos reservados. Feito com 💙 e muita garra tricolor.</p>
+
+    <!-- Link que retorna o visitante para o início do site -->
+    <a href="#home">Voltar ao topo ↑</a>
+
+  </footer>
+
+</body>
+</html>
